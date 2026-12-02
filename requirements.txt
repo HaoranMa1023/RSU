@@ -1,0 +1,19 @@
+# Repair pipeline
+playwright
+requests
+beautifulsoup4
+numpy
+scipy
+pillow
+
+# Structure parser and CLIP
+torch>=1.13
+torchvision
+
+# Design2Code metrics (d2c_metrics.py)
+opencv-python
+colormath
+clip @ git+https://github.com/openai/CLIP.git
+
+# Tests
+pytest

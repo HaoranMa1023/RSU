@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
+
+# Local data, outputs and model weights
+dataset/
+pic/
+checkpoints/
+*.pth
+*.pt
+
+# Local configuration and secrets
+.env
