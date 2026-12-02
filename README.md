@@ -2,6 +2,8 @@
 
 Code for the paper **"Render Structure Uncertainty for HTML Repair in MLLM-based UI-to-Code Generation"** (NeurIPS 2026).
 
+[Paper](https://openreview.net/forum?id=AW3Yb9jstt) | [NeurIPS 2026 page](https://neurips.cc/virtual/2026/poster/154842)
+
 Haoran Ma\*, Jiechao Gao\*, Shisong Tang, Bing Han, Jifeng Hu, Hechang Chen (\* equal contribution)
 
 RSU is a browser-grounded, post-generation repair layer for UI-to-Code systems. It takes a target screenshot and the HTML produced by any base generator, locates unreliable local DOM structures, and repairs them without retraining the generator. Instead of committing to a single error location or a single fix, RSU treats both as search spaces:
@@ -138,7 +140,8 @@ The tests run offline: they never call a model API or download model weights. So
   title     = {Render Structure Uncertainty for HTML Repair in MLLM-based UI-to-Code Generation},
   author    = {Ma, Haoran and Gao, Jiechao and Tang, Shisong and Han, Bing and Hu, Jifeng and Chen, Hechang},
   booktitle = {Advances in Neural Information Processing Systems},
-  year      = {2026}
+  year      = {2026},
+  url       = {https://openreview.net/forum?id=AW3Yb9jstt}
 }
 ```
 
